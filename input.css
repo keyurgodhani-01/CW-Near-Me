@@ -1,0 +1,9 @@
+@font-face { 
+    font-family: 'Gellix';
+    src: url('/fonts/Gellix-Regular.ttf') format('truetype');
+    font-weight: 400;
+    font-style: normal;
+}
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
